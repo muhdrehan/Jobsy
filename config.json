@@ -1,0 +1,24 @@
+{
+  "site": "linkedin",
+  "search": {
+    "linkedin": [
+      "https://www.linkedin.com/jobs/search/?keywords=Project%20Manager",
+      "https://www.linkedin.com/jobs/search/?keywords=Business%20Analyst",
+      "https://www.linkedin.com/jobs/search/?keywords=System%20Analyst",
+      "https://www.linkedin.com/jobs/search/?keywords=Product%20Manager"
+    ]
+  },
+  "maxApplicationsPerRun": 5,
+  "delayMsMin": 3000,
+  "delayMsMax": 7000,
+  "user": {
+    "phone": "03335527847"
+  },
+  "mapping": [
+    { "keywords": ["project manager"], "resume": "project_manager.pdf" },
+    { "keywords": ["business analyst"], "resume": "business_analyst.pdf" },
+    { "keywords": ["system analyst"], "resume": "system_analyst.pdf" },
+    { "keywords": ["product manager"], "resume": "product_manager.pdf" }
+  ],
+  "defaultResume": "default_resume.pdf"
+}
